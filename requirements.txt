@@ -1,0 +1,28 @@
+# E-Mualim Behavior Module Dependencies
+# =====================================
+
+# Core libraries
+opencv-python==4.8.1.78
+mediapipe==0.10.7
+numpy==1.24.3
+
+# Deep Learning
+tensorflow==2.15.0
+tf-keras==2.15.0
+protobuf==3.20.3
+ml-dtypes==0.2.0
+
+# Emotion Detection
+deepface==0.0.79
+
+# FastAPI & Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Statistical Analysis
+scipy==1.11.4
+
+# Additional utilities
+pillow==10.1.0
+pydantic==2.5.0
